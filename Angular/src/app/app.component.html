@@ -5,7 +5,8 @@
     </dx-button>
   </div>
   <dx-toast [(visible)]="isVisible" [width]="230" [height]="50" type="custom">
-    <dxo-position my="bottom" at="bottom" of="#container"> </dxo-position>
+    <dxo-toast-position my="bottom" at="bottom" of="#container">
+    </dxo-toast-position>
     <div *dxTemplate="let data of 'content'">
       <div class="flex-box">
         <span>You have a new message &nbsp;</span>
