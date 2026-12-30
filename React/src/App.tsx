@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import Button from 'devextreme-react/button';
 import Toast, { Position } from 'devextreme-react/toast';
 import notify from 'devextreme/ui/notify';
